@@ -37,30 +37,44 @@ I like to keep a list of things that could become difficult or be annoying.
 Here are some basic outlines for how the bot will respond. Obviously they will need to be expanded into full decision trees.
 
 /issue
+
 What project would you like to report an issue for?
+
 BotsBots/BugBot
-        What would you like to call the issue. This should be just a few words.
+
+What would you like to call the issue. This should be just a few words.
+
 Bot does not bounds check issue string
-        I have searched the known issues on BugBot and this does not appear to be a 
-known bug. Would you like to report it?
+
+I have searched the known issues on BugBot and this does not appear to be a known bug. Would you like to report it?
+
 Yes
-        What were you doing when the issue occurred? Try to help the troubleshooter 
-recreate the issue.
+
+What were you doing when the issue occurred? Try to help the troubleshooter recreate the issue.
+
 Attempt to fill out a report. Put in absurdly long issue string for issue title.
-        What should have happened if the program had worked correctly?
+        
+What should have happened if the program had worked correctly?
+
 User should have been prompted.
-        Now, how did the program actually respond? Be sure to include any error codes.
+        
+Now, how did the program actually respond? Be sure to include any error codes.
+
 Bot crashed and failed to respond to any further input.
 
-        What version of the software were you running?
+What version of the software were you running?
+
 0.0.1 latest version
+
 (Note that for this we may be able to make it smart enough to detect incorrect versions)
-        Now, tell us about the device where the error occurred What operating system is 
-it running? (I.E., Windows 7, Android, etc)
+        
+Now, tell us about the device where the error occurred What operating system is it running? (I.E., Windows 7, Android, etc)
+
 Mac OSX Lion
-        //TODO more info
-        Thank you. Your issue has been submitted. It should appear on github, here 
-https://github.com/BotsBots/BugBot/issues/1
+
+//TODO more info
+        
+Thank you. Your issue has been submitted. It should appear on github, here https://github.com/BotsBots/BugBot/issues/1
 
 
 ## AI features
