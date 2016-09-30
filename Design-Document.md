@@ -18,7 +18,7 @@
 #### Consider:
 * async/await, avoid callback hell - https://github.com/yortus/asyncawait
 * Natural node, natural language tools for nodejs - https://github.com/NaturalNode/natural
-* Telegram integration - https://github.com/naltox/telegram-node-bot
+* winston - logging - https://github.com/winstonjs/winston
 
 ## Potential Hurdles
 I like to keep a list of things that could become difficult or be annoying.
